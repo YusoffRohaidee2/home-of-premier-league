@@ -221,10 +221,6 @@
             line-height: 1.5;
         }
 
-        .guide-box strong {
-            color: #fff;
-        }
-
         /* Holographic Player Wrapper */
         .player-wrapper {
             background: var(--card-bg);
@@ -274,7 +270,7 @@
             visibility: visible;
         }
 
-        /* Channel Switching Loading Overlay (Fade In & Out) */
+        /* Channel Switching Loading Overlay */
         .channel-loader-overlay {
             position: absolute;
             inset: 0;
@@ -336,7 +332,6 @@
             to { opacity: 1; }
         }
 
-        /* Video.js Cyber Styling */
         .video-js .vjs-big-play-button {
             background-color: rgba(0, 255, 204, 0.85) !important;
             border: 2px solid var(--neon-green) !important;
@@ -647,10 +642,11 @@
                     </video>
                 </div>
 
-                <!-- Server 2: Embed Iframe Player -->
+                <!-- Server 2: Embed Iframe Player (Sandboxed untuk sekat pop-up & ad redirect) -->
                 <iframe id="embed-player" 
                         class="player-element active-player"
                         src="about:blank" 
+                        sandbox="allow-scripts allow-same-origin allow-presentation"
                         allow="autoplay; encrypted-media; picture-in-picture; fullscreen" 
                         allowfullscreen>
                 </iframe>
@@ -666,10 +662,9 @@
         <!-- CATEGORY: ENGLISH -->
         <div class="category-section">
             <div class="category-header">
-                <i class="fa-solid fa-globe"></i> English Broadcast
+                <i class="fa-solid fa-globe"></i> English
             </div>
             <div class="channel-buttons-grid">
-                <!-- Star Sports Select 1 HD -->
                 <button class="channel-btn active" onclick="playChannel('Star Sports Select 1 HD', 'https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8', 'iframe', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
@@ -678,118 +673,258 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <!-- Sky Sports Premier League -->
-                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'iframe', this)">
+                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://ameditv.ai.studio/api/proxy?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>Sky Sports Premier League</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 1 (Server 1)', 'https://allrounder3-0.pages.dev/cricket/tnt', 'direct-iframe', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>TNT Sports 1 (Server 1)</span></div>
+                    </div>
+                    <span class="status-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 1 (Server 2)', 'https://ollinone.pages.dev/tnt1', 'direct-iframe', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>TNT Sports 1 (Server 2)</span></div>
+                    </div>
+                    <span class="status-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 1 (Server 3)', 'https://brswerplayer.pages.dev/eeraplayer?id=TNT', 'direct-iframe', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>TNT Sports 1 (Server 3)</span></div>
+                    </div>
+                    <span class="status-tag">IFRAME</span>
+                </button>
             </div>
         </div>
 
-        <!-- CATEGORY: INTERNATIONAL BROADCAST -->
+        <!-- CATEGORY: SPANISH -->
         <div class="category-section">
             <div class="category-header">
-                <i class="fa-solid fa-satellite"></i> International Broadcast
+                <i class="fa-solid fa-futbol"></i> Spanish
             </div>
             <div class="channel-buttons-grid">
-                <!-- CCTV-5 -->
-                <button class="channel-btn" onclick="playChannel('CCTV-5', 'https://php.jdshipin.com/TVOD/iptv.php?id=cctv5', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('NBC Universo', 'https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/88.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>CCTV-5</span></div>
+                        <div class="btn-text-container"><span>NBC Universo</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <!-- Telemundo -->
-                <button class="channel-btn" onclick="playChannel('Telemundo', 'https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('ESPN Brazil', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://cdn-rj.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Telemundo</span></div>
+                        <div class="btn-text-container"><span>ESPN Brazil</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <!-- Canal+ Foot FR -->
-                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('ESPN2 Brazil', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://streaming.sattvgo.com.br/ESPN2_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>ESPN2 Brazil</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('ESPN4 Brazil', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://cdn-sp1.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>ESPN4 Brazil</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- CATEGORY: ARAB -->
+        <div class="category-section">
+            <div class="category-header">
+                <i class="fa-solid fa-moon"></i> Arab
+            </div>
+            <div class="channel-buttons-grid">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 1 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 2)', 'https://balance.footballii.ir/hls2/bein1.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 1 Arabia (Server 2)</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 3)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://edge22.776740.ir.cdn.ir/hls2/bein1.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 1 Arabia (Server 3)</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 2 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_2_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 2 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 3 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_3_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 3 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 4 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_4_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 4 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 5 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_5_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 5 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 6 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_6_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 6 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 7 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_7_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 7 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 8 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_8_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 8 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 9 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_9_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>beIN SPORTS 9 Arabia</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Alwan Arriyaidiya 1', 'https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/chunks.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Alwan Arriyaidiya 1</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('NRT Sport', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/nrt_sport/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>NRT Sport</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Falcone 1', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Falcone 1</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Falcone 2', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Falcone 2</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Aso Sport', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/index.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Aso Sport</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Al-Fajer TV', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://edge22.358598.ir.cdn.ir/hls2/ozfest.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Al-Fajer TV</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- CATEGORY: PERSIAN -->
+        <div class="category-section">
+            <div class="category-header">
+                <i class="fa-solid fa-tv"></i> Persian
+            </div>
+            <div class="channel-buttons-grid">
+                <button class="channel-btn" onclick="playChannel('IRIB Varzesh', 'https://edge22.776740.ir.cdn.ir/hls2/varzeshtest.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>IRIB Varzesh</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- CATEGORY: FRENCH -->
+        <div class="category-section">
+            <div class="category-header">
+                <i class="fa-solid fa-satellite"></i> French
+            </div>
+            <div class="channel-buttons-grid">
+                <button class="channel-btn" onclick="playChannel('Canal+ Sport 360 FR', 'https://ameditv.ai.studio/api/proxy?url=http://tv.streambox.fr/live/testlivestream/testlivestream/24.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Canal+ Sport 360 FR</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR', 'https://ameditv.ai.studio/api/proxy?url=http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>Canal+ Foot FR</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 1 Arabia -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 1 Arabia', 'https://balance.footballii.ir/hls2/bein1.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 1 Arabia</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 1 Arabia (Server 2) -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 1 Arabia (Server 2)', 'https://cp11.adabmedia.com/hls2/bein1.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 1 Arabia (Server 2)</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 1 Arabia (Server 3) -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 1 Arabia (Server 3)', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 1 Arabia (Server 3)</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 4 Arabia -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 4 Arabia', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 4 Arabia</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 5 Arabia -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 5 Arabia', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 5 Arabia</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- beIN Sports 6 Arabia -->
-                <button class="channel-btn" onclick="playChannel('beIN Sports 6 Arabia', 'https://tv.alziocell.my.id/proxy.php/proxy.php?url=http://dashcloudflare.ddns.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>beIN Sports 6 Arabia</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- IRIB TV3 -->
-                <button class="channel-btn" onclick="playChannel('IRIB TV3', 'https://cp11.adabmedia.com/hls2/tv3.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>IRIB TV3</span></div>
-                    </div>
-                    <span class="status-tag">ONLINE</span>
-                </button>
-
-                <!-- IRIB TV3 (Server 2) -->
-                <button class="channel-btn" onclick="playChannel('IRIB TV3 (Server 2)', 'https://cp11.adabmedia.com/hls2/tv3test.m3u8', 'videojs', this)">
-                    <div class="btn-label">
-                        <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>IRIB TV3 (Server 2)</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
@@ -810,7 +945,6 @@
         let isInitialLoad = true;
 
         document.addEventListener('DOMContentLoaded', function() {
-            // Initialize Video.js Player
             vjsPlayer = videojs('vjs-player', {
                 autoplay: true,
                 controls: true,
@@ -819,7 +953,6 @@
                 liveui: true
             });
 
-            // Load Default Priority Channel (Star Sports Select 1 HD) without initial transition delay
             loadStream(
                 'Star Sports Select 1 HD', 
                 'https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8', 
@@ -829,12 +962,10 @@
         });
 
         function playChannel(channelTitle, mediaUrl, playerType, element) {
-            // Cancel any pending channel switch timer
             if (switchTimeout) {
                 clearTimeout(switchTimeout);
             }
 
-            // Update Active button state immediately
             const buttons = document.querySelectorAll('.channel-btn');
             buttons.forEach(function(btn) {
                 btn.classList.remove('active');
@@ -843,7 +974,6 @@
                 element.classList.add('active');
             }
 
-            // Mobile auto-scroll to player view
             if (window.innerWidth <= 768) {
                 document.querySelector('.player-wrapper').scrollIntoView({ behavior: 'smooth' });
             }
@@ -853,13 +983,11 @@
             const loader = document.getElementById('channel-loader');
             const loaderTarget = document.getElementById('loader-target-name');
 
-            // Step 1: Fade out current player & fade in loading overlay
             loaderTarget.textContent = channelTitle;
             vjsBox.classList.remove('active-player');
             iframePlayer.classList.remove('active-player');
             loader.classList.add('active');
 
-            // Step 2: Wait 2.5 seconds (within 2-3s margin), load new stream, then fade back in
             switchTimeout = setTimeout(function() {
                 loadStream(channelTitle, mediaUrl, playerType);
                 loader.classList.remove('active');
@@ -867,25 +995,21 @@
         }
 
         function loadStream(channelTitle, mediaUrl, playerType) {
-            // Update Title Label
             document.getElementById('current-channel-title').innerHTML = '<i class="fa-solid fa-satellite-dish"></i> ' + channelTitle;
 
             const vjsBox = document.getElementById('vjs-player-box');
             const iframePlayer = document.getElementById('embed-player');
             const playerLabel = document.getElementById('player-type-label');
 
-            // Destroy previous Hls.js instance safely
             if (hlsInstance) {
                 hlsInstance.destroy();
                 hlsInstance = null;
             }
 
             if (playerType === 'videojs') {
-                // Hide iframe and clear its source
                 iframePlayer.classList.remove('active-player');
                 iframePlayer.src = 'about:blank';
 
-                // Show Video.js container (triggers fade-in)
                 vjsBox.classList.add('active-player');
                 playerLabel.textContent = 'Server 1 (HLS Engine)';
 
@@ -912,20 +1036,23 @@
                         console.log("Autoplay notification:", err);
                     });
                 }
-            } else if (playerType === 'iframe') {
-                // Pause video.js if playing
+            } else if (playerType === 'direct-iframe') {
                 if (vjsPlayer) {
                     vjsPlayer.pause();
                 }
 
-                // Hide video.js container
                 vjsBox.classList.remove('active-player');
-
-                // Show Server 2 iframe player (triggers fade-in)
                 iframePlayer.classList.add('active-player');
-                playerLabel.textContent = 'Server 2 (Embed Player)';
+                playerLabel.textContent = 'Server 2 (Direct iFrame - Sandboxed)';
+                iframePlayer.src = mediaUrl;
+            } else if (playerType === 'iframe') {
+                if (vjsPlayer) {
+                    vjsPlayer.pause();
+                }
 
-                // Load URL into embed iframe
+                vjsBox.classList.remove('active-player');
+                iframePlayer.classList.add('active-player');
+                playerLabel.textContent = 'Server 2 (Embed Player - Sandboxed)';
                 iframePlayer.src = 'https://player.icanplay.my.id/?url=' + encodeURIComponent(mediaUrl);
             }
         }

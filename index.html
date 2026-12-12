@@ -634,7 +634,7 @@
                 </div>
 
                 <!-- Server 1: Video.js / HLS Player -->
-                <div id="vjs-player-box" class="player-element">
+                <div id="vjs-player-box" class="player-element active-player">
                     <video id="vjs-player" class="video-js vjs-big-play-centered vjs-fluid w-full h-full" controls preload="auto" crossorigin="anonymous">
                         <p class="vjs-no-js">
                             Please enable JavaScript to watch this stream.
@@ -644,7 +644,7 @@
 
                 <!-- Server 2: Embed Iframe Player (Sandboxed untuk sekat pop-up & ad redirect) -->
                 <iframe id="embed-player" 
-                        class="player-element active-player"
+                        class="player-element"
                         src="about:blank" 
                         sandbox="allow-scripts allow-same-origin allow-presentation"
                         allow="autoplay; encrypted-media; picture-in-picture; fullscreen" 
@@ -654,7 +654,7 @@
             <div class="player-info">
                 <h3 id="current-channel-title"><i class="fa-solid fa-satellite-dish"></i> Star Sports Select 1 HD</h3>
                 <div class="badge-ultra">
-                    <i class="fa-solid fa-play-circle" style="color: var(--neon-green);"></i> <span id="player-type-label">Server 2 (Embed Player)</span>
+                    <i class="fa-solid fa-play-circle" style="color: var(--neon-green);"></i> <span id="player-type-label">Server 1 (HLS Engine)</span>
                 </div>
             </div>
         </div>
@@ -776,7 +776,7 @@
             <div class="category-header">
                 <i class="fa-solid fa-moon"></i> Arab
             </div>
-
+            <div class="channel-buttons-grid">
                 <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia', 'https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
@@ -900,7 +900,7 @@
             loadStream(
                 'Star Sports Select 1 HD', 
                 'https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8', 
-                'iframe'
+                'videojs'
             );
             isInitialLoad = false;
         });
@@ -989,15 +989,6 @@
                 iframePlayer.classList.add('active-player');
                 playerLabel.textContent = 'Server 2 (Direct iFrame - Sandboxed)';
                 iframePlayer.src = mediaUrl;
-            } else if (playerType === 'iframe') {
-                if (vjsPlayer) {
-                    vjsPlayer.pause();
-                }
-
-                vjsBox.classList.remove('active-player');
-                iframePlayer.classList.add('active-player');
-                playerLabel.textContent = 'Server 2 (Embed Player - Sandboxed)';
-                iframePlayer.src = 'https://player.icanplay.my.id/?url=' + encodeURIComponent(mediaUrl);
             }
         }
     </script>

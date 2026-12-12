@@ -620,7 +620,7 @@
         <!-- Viewing Guide -->
         <div class="guide-box">
             <h4><i class="fa-solid fa-circle-info"></i> Live Streaming Guide</h4>
-            <p><i class="fa-solid fa-angle-right" style="color: var(--neon-green);"></i> Pilih saluran mengikut kategori bahasa di bawah untuk siaran langsung perlawanan.</p>
+            <p><i class="fa-solid fa-angle-right" style="color: var(--neon-green);"></i> Pilih saluran mengikut kategori di bawah untuk siaran langsung perlawanan.</p>
         </div>
 
         <!-- Holographic Player Wrapper -->
@@ -673,7 +673,7 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://ameditv.ai.studio/api/proxy?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>Sky Sports Premier League</span></div>
@@ -681,7 +681,15 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('TNT Sports 1 (HLS)', 'https://tvsen5.aynaott.com/asdfadsf/index.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('USA Network', 'https://ameditv.ai.studio/api/proxy?url=http://4.30.180.36:8420/usa/index.m3u8?token=test', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>USA Network</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 1 (HLS)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://tvsen5.aynaott.com/asdfadsf/index.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>TNT Sports 1 (HLS)</span></div>
@@ -715,10 +723,10 @@
             </div>
         </div>
 
-        <!-- CATEGORY: SPANISH -->
+        <!-- CATEGORY: SPANISH & PORTUGUESE -->
         <div class="category-section">
             <div class="category-header">
-                <i class="fa-solid fa-futbol"></i> Spanish
+                <i class="fa-solid fa-futbol"></i> Spanish &amp; Portuguese
             </div>
             <div class="channel-buttons-grid">
                 <button class="channel-btn" onclick="playChannel('Telemundo', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8', 'videojs', this)">
@@ -729,10 +737,34 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('NBC Universo', 'https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/88.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('ESPN Brazil', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://cdn-rj.satlabscloud.com.br/ESPN_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>NBC Universo</span></div>
+                        <div class="btn-text-container"><span>ESPN Brazil</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('ESPN4 Brazil', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://cdn-sp1.satlabscloud.com.br/ESPN4_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>ESPN4 Brazil</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- CATEGORY: FRENCH -->
+        <div class="category-section">
+            <div class="category-header">
+                <i class="fa-solid fa-tv"></i> French
+            </div>
+            <div class="channel-buttons-grid">
+                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>Canal+ Foot FR</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
@@ -745,7 +777,7 @@
                 <i class="fa-solid fa-moon"></i> Arab
             </div>
             <div class="channel-buttons-grid">
-                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://balance.footballii.ir/hls2/bein1.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://11iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>beIN SPORTS 1 Arabia</span></div>
@@ -753,7 +785,7 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 2)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://edge22.776740.ir.cdn.ir/hls2/bein1.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 2)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>beIN SPORTS 1 Arabia (Server 2)</span></div>
@@ -761,7 +793,7 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 3)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 1 Arabia (Server 3)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://edge22.776740.ir.cdn.ir/hls2/bein1.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>beIN SPORTS 1 Arabia (Server 3)</span></div>
@@ -769,7 +801,7 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('beIN SPORTS 4 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 4 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://11iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>beIN SPORTS 4 Arabia</span></div>
@@ -777,7 +809,7 @@
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('beIN SPORTS 5 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://2cdn.syria-player.info/proxy.php?stream=live/bein5.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS 5 Arabia', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=https://11iptv.s3.us-east-1.amazonaws.com/bein5/720p/manifest.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
                         <div class="btn-text-container"><span>beIN SPORTS 5 Arabia</span></div>
@@ -787,48 +819,64 @@
             </div>
         </div>
 
-        <!-- CATEGORY: SLOVAK / CANAL+ SPORT -->
+        <!-- CATEGORY: REGIONAL SPORTS -->
         <div class="category-section">
             <div class="category-header">
-                <i class="fa-solid fa-satellite"></i> Canal+ Sport SK
+                <i class="fa-solid fa-satellite"></i> Regional Sports
             </div>
             <div class="channel-buttons-grid">
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport SK', 'https://ameditv.ai.studio/api/proxy?url=http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport/live_fullhd?offsetSeconds=0', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Aro Sport HD1', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/129.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Canal+ Sport SK</span></div>
+                        <div class="btn-text-container"><span>Aro Sport HD1</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport 5 SK', 'https://ameditv.ai.studio/api/proxy?url=http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport5/live_fullhd?offsetSeconds=0', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Aro Sport HD2', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/150.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Canal+ Sport 5 SK</span></div>
+                        <div class="btn-text-container"><span>Aro Sport HD2</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport 6 SK', 'https://ameditv.ai.studio/api/proxy?url=http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport6/live_fullhd?offsetSeconds=0', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Aro Sport HD3', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/200.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Canal+ Sport 6 SK</span></div>
+                        <div class="btn-text-container"><span>Aro Sport HD3</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport 7 SK', 'https://ameditv.ai.studio/api/proxy?url=http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport7/live_fullhd?offsetSeconds=0', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Astera Sport HD1', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/149.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Canal+ Sport 7 SK</span></div>
+                        <div class="btn-text-container"><span>Astera Sport HD1</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport 8 SK', 'https://ameditv.ai.studio/api/proxy?url=http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport8/live_fullhd?offsetSeconds=0', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Astera Sport HD2', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/4321.m3u8', 'videojs', this)">
                     <div class="btn-label">
                         <i class="fa-solid fa-play"></i>
-                        <div class="btn-text-container"><span>Canal+ Sport 8 SK</span></div>
+                        <div class="btn-text-container"><span>Astera Sport HD2</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('AVA Sport 2', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/4690.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>AVA Sport 2</span></div>
+                    </div>
+                    <span class="status-tag">ONLINE</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('NRT Sport', 'https://ameditv.ai.studio/api/proxy?url=http://185.95.184.33:25461/live/11787/2486/167.m3u8', 'videojs', this)">
+                    <div class="btn-label">
+                        <i class="fa-solid fa-play"></i>
+                        <div class="btn-text-container"><span>NRT Sport</span></div>
                     </div>
                     <span class="status-tag">ONLINE</span>
                 </button>

@@ -53,7 +53,6 @@
             overflow-x: hidden;
         }
 
-        /* Futuristic Cyber Grid Background */
         body::before {
             content: '';
             position: fixed;
@@ -66,19 +65,14 @@
             z-index: 0;
         }
 
-        ::-webkit-scrollbar {
-            width: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #05020c;
-        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #05020c; }
         ::-webkit-scrollbar-thumb {
             background: var(--neon-purple);
             border: 1px solid var(--neon-green);
             border-radius: 3px;
         }
 
-        /* Header HUD Navigation */
         header {
             position: sticky;
             top: 0;
@@ -95,13 +89,8 @@
             gap: 12px;
         }
 
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
+        .brand { display: flex; align-items: center; gap: 16px; }
 
-        /* Fixed High-Contrast Logo Bezel */
         .logo-bezel {
             background: linear-gradient(135deg, #37003c 0%, #190024 100%);
             padding: 8px 14px;
@@ -112,13 +101,6 @@
             box-shadow: 0 0 20px rgba(0, 255, 204, 0.35), inset 0 0 10px rgba(0, 255, 204, 0.2);
             border: 1px solid var(--neon-green);
             flex-shrink: 0;
-        }
-
-        .logo-bezel svg {
-            height: 36px;
-            width: 36px;
-            display: block;
-            filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.7));
         }
 
         .logo-bezel img {
@@ -138,7 +120,6 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             text-transform: uppercase;
-            text-shadow: 0 0 20px rgba(0,255,204,0.4);
         }
 
         .brand-sub {
@@ -171,8 +152,7 @@
         }
 
         .pulse-dot {
-            width: 8px;
-            height: 8px;
+            width: 8px; height: 8px;
             background-color: var(--neon-pink);
             border-radius: 50%;
             box-shadow: 0 0 12px var(--neon-pink);
@@ -184,10 +164,7 @@
             100% { box-shadow: 0 0 25px rgba(255, 0, 85, 0.9); }
         }
 
-        @keyframes blink {
-            from { opacity: 0.3; }
-            to { opacity: 1; }
-        }
+        @keyframes blink { from { opacity: 0.3; } to { opacity: 1; } }
 
         .container {
             max-width: 1300px;
@@ -199,7 +176,6 @@
             z-index: 1;
         }
 
-        /* Info Guide Box */
         .guide-box {
             background: var(--card-bg);
             border: 1px solid var(--glass-border);
@@ -218,7 +194,6 @@
             display: flex;
             align-items: center;
             gap: 10px;
-            text-shadow: 0 0 10px rgba(0,255,204,0.4);
         }
 
         .guide-box p {
@@ -228,14 +203,12 @@
             line-height: 1.5;
         }
 
-        /* Holographic Player Wrapper */
         .player-wrapper {
             background: var(--card-bg);
             border: 1px solid var(--glass-border);
             border-radius: 24px;
             padding: 18px;
             backdrop-filter: blur(25px);
-            -webkit-backdrop-filter: blur(25px);
             box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 40px rgba(0, 255, 204, 0.15);
             margin-bottom: 35px;
             position: relative;
@@ -252,18 +225,16 @@
         .player-container {
             position: relative;
             width: 100%;
-            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            padding-top: 56.25%;
             background-color: #000;
             border-radius: 16px;
             overflow: hidden;
             border: 1px solid rgba(0, 255, 204, 0.2);
-            box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.9);
         }
 
         .player-element {
             position: absolute;
-            top: 0;
-            left: 0;
+            top: 0; left: 0;
             width: 100% !important;
             height: 100% !important;
             border: none;
@@ -277,7 +248,6 @@
             visibility: visible;
         }
 
-        /* Channel Switching Loading Overlay */
         .channel-loader-overlay {
             position: absolute;
             inset: 0;
@@ -301,20 +271,15 @@
         }
 
         .cyber-spinner {
-            width: 56px;
-            height: 56px;
+            width: 56px; height: 56px;
             border: 3px solid rgba(0, 255, 204, 0.15);
             border-top: 3px solid var(--neon-green);
             border-right: 3px solid var(--neon-blue);
             border-radius: 50%;
             animation: spin 0.85s linear infinite;
-            box-shadow: 0 0 25px rgba(0, 255, 204, 0.4);
         }
 
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
 
         .loader-text {
             font-family: var(--font-tech);
@@ -322,8 +287,6 @@
             color: var(--neon-green);
             letter-spacing: 2.5px;
             text-transform: uppercase;
-            text-shadow: 0 0 12px rgba(0, 255, 204, 0.6);
-            animation: pulse-text 1.2s infinite alternate;
         }
 
         .loader-channel-name {
@@ -331,12 +294,6 @@
             font-size: 1.05rem;
             font-weight: 700;
             color: #fff;
-            letter-spacing: 1px;
-        }
-
-        @keyframes pulse-text {
-            from { opacity: 0.6; }
-            to { opacity: 1; }
         }
 
         .video-js .vjs-big-play-button {
@@ -344,23 +301,13 @@
             border: 2px solid var(--neon-green) !important;
             color: #030008 !important;
             border-radius: 50% !important;
-            width: 75px !important;
-            height: 75px !important;
+            width: 75px !important; height: 75px !important;
             line-height: 71px !important;
             margin-top: -37.5px !important;
             margin-left: -37.5px !important;
-            box-shadow: 0 0 30px rgba(0, 255, 204, 0.8);
-            transition: all 0.3s ease;
         }
 
-        .video-js .vjs-big-play-button:hover {
-            transform: scale(1.1);
-            background-color: var(--neon-green) !important;
-        }
-
-        .video-js .vjs-play-progress {
-            background-color: var(--neon-green);
-        }
+        .video-js .vjs-play-progress { background-color: var(--neon-green); }
 
         .player-info {
             display: flex;
@@ -378,14 +325,9 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            letter-spacing: 1px;
-            text-shadow: 0 0 10px rgba(255,255,255,0.4);
         }
 
-        .player-info h3 i {
-            color: var(--neon-green);
-            filter: drop-shadow(0 0 10px var(--neon-green));
-        }
+        .player-info h3 i { color: var(--neon-green); }
 
         .badge-ultra {
             font-family: var(--font-sub);
@@ -399,17 +341,14 @@
             display: flex;
             align-items: center;
             gap: 8px;
-            box-shadow: 0 0 15px rgba(0, 136, 255, 0.3);
         }
 
-        /* Category & Channel Grid */
         .category-section {
             background: var(--card-bg);
             border: 1px solid var(--glass-border);
             border-radius: 24px;
             padding: 26px;
             backdrop-filter: blur(25px);
-            -webkit-backdrop-filter: blur(25px);
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
             margin-bottom: 24px;
         }
@@ -426,13 +365,9 @@
             letter-spacing: 1.5px;
             border-bottom: 1px solid rgba(0, 255, 204, 0.15);
             padding-bottom: 14px;
-            text-shadow: 0 0 10px rgba(0,255,204,0.4);
         }
 
-        .category-header i {
-            color: var(--neon-blue);
-            filter: drop-shadow(0 0 8px var(--neon-blue));
-        }
+        .category-header i { color: var(--neon-blue); }
 
         .channel-buttons-grid {
             display: grid;
@@ -459,18 +394,6 @@
             overflow: hidden;
         }
 
-        .channel-btn::before {
-            content: '';
-            position: absolute;
-            top: 0; left: -100%; width: 100%; height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(0, 255, 204, 0.1), transparent);
-            transition: 0.5s;
-        }
-
-        .channel-btn:hover::before {
-            left: 100%;
-        }
-
         .channel-btn .btn-label {
             display: flex;
             align-items: center;
@@ -485,23 +408,14 @@
             text-overflow: ellipsis;
             white-space: nowrap;
             width: 100%;
-            position: relative;
         }
 
-        .channel-btn i {
-            font-size: 0.95rem;
-            color: var(--neon-green);
-            transition: transform 0.3s ease;
-            flex-shrink: 0;
-            filter: drop-shadow(0 0 5px var(--neon-green));
-        }
+        .channel-btn i { color: var(--neon-green); flex-shrink: 0; }
 
         .channel-btn:hover {
             background: rgba(0, 255, 204, 0.08);
             border-color: var(--neon-green);
-            color: #fff;
             transform: translateY(-3px);
-            box-shadow: 0 8px 25px rgba(0, 255, 204, 0.3);
         }
 
         .channel-btn.active {
@@ -509,14 +423,9 @@
             color: #030008;
             font-weight: 800;
             border-color: var(--neon-green);
-            box-shadow: 0 0 30px rgba(0, 255, 204, 0.7);
-            transform: scale(1.02);
         }
 
-        .channel-btn.active i {
-            color: #030008 !important;
-            filter: none;
-        }
+        .channel-btn.active i { color: #030008 !important; }
 
         .channel-btn .status-tag {
             font-family: var(--font-sub);
@@ -525,27 +434,21 @@
             border-radius: 6px;
             background: rgba(0, 255, 204, 0.1);
             color: var(--neon-green);
-            letter-spacing: 0.8px;
-            white-space: nowrap;
-            flex-shrink: 0;
             border: 1px solid var(--neon-green);
             font-weight: 700;
-            box-shadow: 0 0 8px rgba(0, 255, 204, 0.2);
+            white-space: nowrap;
         }
 
         .channel-btn .status-tag.iframe-tag {
             background: rgba(157, 0, 255, 0.15);
             color: #e0b3ff;
             border-color: var(--neon-purple);
-            box-shadow: 0 0 8px rgba(157, 0, 255, 0.3);
         }
 
         .channel-btn.active .status-tag {
             background: rgba(3, 0, 8, 0.25);
             color: #030008;
             border-color: rgba(3, 0, 8, 0.4);
-            font-weight: 800;
-            box-shadow: none;
         }
 
         footer {
@@ -556,57 +459,15 @@
             color: var(--text-sub);
             background: rgba(3, 0, 8, 0.95);
             border-top: 1px solid var(--glass-border);
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
             font-family: var(--font-sub);
             letter-spacing: 1px;
-            position: relative;
-            z-index: 1;
         }
 
-        footer strong {
-            color: var(--neon-green);
-            font-weight: 700;
-            text-shadow: 0 0 10px rgba(0,255,204,0.4);
-        }
+        footer strong { color: var(--neon-green); }
 
         @media (max-width: 768px) {
-            header {
-                padding: 12px 16px;
-            }
-            .brand {
-                gap: 10px;
-            }
-            .logo-bezel {
-                padding: 6px 10px;
-            }
-            .logo-bezel svg {
-                height: 28px;
-                width: 28px;
-            }
-            .logo-bezel img {
-                height: 26px;
-                width: auto;
-            }
-            .brand-sub {
-                font-size: 0.72rem;
-            }
-            .live-badge {
-                padding: 6px 10px;
-                font-size: 0.65rem;
-                gap: 6px;
-            }
-            .container {
-                padding: 0 12px;
-                margin: 16px auto;
-            }
-            .category-section {
-                padding: 18px;
-            }
-            .channel-buttons-grid {
-                grid-template-columns: 1fr;
-            }
+            header { padding: 12px 16px; }
+            .channel-buttons-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -632,30 +493,25 @@
 
     <div class="container">
         
-        <!-- Viewing Guide -->
         <div class="guide-box">
             <h4><i class="fa-solid fa-circle-info"></i> Live Streaming Guide</h4>
-            <p><i class="fa-solid fa-angle-right" style="color: var(--neon-green);"></i> Pilih saluran mengikut kategori bahasa di bawah (<strong>English</strong>, <strong>Arabic</strong>, <strong>French</strong>, <strong>Miscellaneous</strong>).</p>
+            <p><i class="fa-solid fa-angle-right" style="color: var(--neon-green);"></i> Pilih saluran mengikut kategori bahasa di bawah (<strong>English</strong>, <strong>Arabic</strong>, <strong>French</strong>, <strong>Italian</strong>, <strong>Miscellaneous</strong>).</p>
         </div>
 
-        <!-- Holographic Player Wrapper -->
         <div class="player-wrapper">
             <div class="player-container">
-                <!-- Channel Switching Loading Overlay -->
                 <div id="channel-loader" class="channel-loader-overlay">
                     <div class="cyber-spinner"></div>
                     <div class="loader-text">CONNECTING FEED...</div>
                     <div id="loader-target-name" class="loader-channel-name">Star Sports Select 1 HD</div>
                 </div>
 
-                <!-- Server 1: Video.js / HLS Player -->
                 <div id="vjs-player-box" class="player-element active-player">
                     <video id="vjs-player" class="video-js vjs-big-play-centered vjs-fluid" controls preload="auto" crossorigin="anonymous">
                         <p class="vjs-no-js">Please enable JavaScript to watch this stream.</p>
                     </video>
                 </div>
 
-                <!-- Server 2: Embed Iframe Player (Sandboxed untuk sekat pop-up & ad redirect) -->
                 <iframe id="embed-player" 
                         class="player-element"
                         src="about:blank" 
@@ -688,7 +544,7 @@
                     <span class="status-tag">HLS</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://ameditv.ai.studio/api/proxy?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Sky Sports Premier League', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8', 'videojs', this)">
                     <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Sky Sports Premier League</span></div></div>
                     <span class="status-tag">HLS</span>
                 </button>
@@ -710,6 +566,31 @@
 
                 <button class="channel-btn" onclick="playChannel('TNT Sports 1 (iFrame S3)', 'https://brswerplayer.pages.dev/eeraplayer?id=TNT', 'direct-iframe', this)">
                     <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 1 (S3)</span></div></div>
+                    <span class="status-tag iframe-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 2', 'https://brswerplayer.pages.dev/eeraplayer?id=TNT2', 'direct-iframe', this)">
+                    <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 2</span></div></div>
+                    <span class="status-tag iframe-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 3 (S1)', 'https://ollinone.pages.dev/tnt3', 'direct-iframe', this)">
+                    <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 3 (S1)</span></div></div>
+                    <span class="status-tag iframe-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 3 (S2)', 'https://brswerplayer.pages.dev/eeraplayer?id=TNT3', 'direct-iframe', this)">
+                    <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 3 (S2)</span></div></div>
+                    <span class="status-tag iframe-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 4 (S1)', 'https://ollinone.pages.dev/tnt4', 'direct-iframe', this)">
+                    <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 4 (S1)</span></div></div>
+                    <span class="status-tag iframe-tag">IFRAME</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('TNT Sports 4 (S2)', 'https://brswerplayer.pages.dev/eeraplayer?id=TNT4', 'direct-iframe', this)">
+                    <div class="btn-label"><i class="fa-solid fa-window-maximize"></i><div class="btn-text-container"><span>TNT Sports 4 (S2)</span></div></div>
                     <span class="status-tag iframe-tag">IFRAME</span>
                 </button>
 
@@ -791,6 +672,36 @@
                     <span class="status-tag">HLS</span>
                 </button>
 
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 5 FHD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 5 FHD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 5 HD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 5 HD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 6 FHD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 6 FHD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 6 HD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 6 HD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 7 FHD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 7 FHD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('beIN SPORTS Arabia 7 HD', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>beIN SPORTS Arabia 7 HD</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
                 <button class="channel-btn" onclick="playChannel('ASO Sport', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/ku/ku/unit/aso_sport/index.m3u8', 'videojs', this)">
                     <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>ASO Sport</span></div></div>
                     <span class="status-tag">HLS</span>
@@ -819,23 +730,31 @@
                 <i class="fa-solid fa-flag"></i> French Broadcasters
             </div>
             <div class="channel-buttons-grid">
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport 360 FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://tv.streambox.fr/live/testlivestream/testlivestream/24.m3u8', 'videojs', this)">
-                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Canal+ Sport 360 FR</span></div></div>
+                <button class="channel-btn" onclick="playChannel('Canal+ FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Canal+ FR</span></div></div>
                     <span class="status-tag">HLS</span>
                 </button>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Sport FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8', 'videojs', this)">
-                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Canal+ Sport FR</span></div></div>
-                    <span class="status-tag">HLS</span>
-                </button>
-
-                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8', 'videojs', this)">
+                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8', 'videojs', this)">
                     <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Canal+ Foot FR</span></div></div>
                     <span class="status-tag">HLS</span>
                 </button>
+            </div>
+        </div>
 
-                <button class="channel-btn" onclick="playChannel('Canal+ Foot FR (Server 2)', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8', 'videojs', this)">
-                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Canal+ Foot FR (S2)</span></div></div>
+        <!-- CATEGORY: ITALIAN BROADCASTERS -->
+        <div class="category-section">
+            <div class="category-header">
+                <i class="fa-solid fa-tv"></i> Italian Broadcasters
+            </div>
+            <div class="channel-buttons-grid">
+                <button class="channel-btn" onclick="playChannel('Sky Sport Calcio', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-calcio/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Sky Sport Calcio</span></div></div>
+                    <span class="status-tag">HLS</span>
+                </button>
+
+                <button class="channel-btn" onclick="playChannel('Sky Sport Uno', 'https://bluesky-proxy.joseph-yusoff.workers.dev/?url=http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8', 'videojs', this)">
+                    <div class="btn-label"><i class="fa-solid fa-play"></i><div class="btn-text-container"><span>Sky Sport Uno</span></div></div>
                     <span class="status-tag">HLS</span>
                 </button>
             </div>
@@ -925,7 +844,6 @@
                 liveui: true
             });
 
-            // Load default channel
             loadStream(
                 'Star Sports Select 1 HD', 
                 'https://sbsw.b-cdn.net/StarSportsHD1/720p1m/video.m3u8', 
@@ -934,17 +852,10 @@
         });
 
         function playChannel(channelTitle, mediaUrl, playerType, element) {
-            if (switchTimeout) {
-                clearTimeout(switchTimeout);
-            }
+            if (switchTimeout) clearTimeout(switchTimeout);
 
-            const buttons = document.querySelectorAll('.channel-btn');
-            buttons.forEach(function(btn) {
-                btn.classList.remove('active');
-            });
-            if (element) {
-                element.classList.add('active');
-            }
+            document.querySelectorAll('.channel-btn').forEach(btn => btn.classList.remove('active'));
+            if (element) element.classList.add('active');
 
             if (window.innerWidth <= 768) {
                 document.querySelector('.player-wrapper').scrollIntoView({ behavior: 'smooth' });
@@ -988,31 +899,18 @@
                 const techVideoElement = vjsPlayer.tech({ IWillNotUseThisInPlugins: true }).el();
 
                 if (Hls.isSupported()) {
-                    hlsInstance = new Hls({
-                        enableWorker: true,
-                        lowLatencyMode: true
-                    });
+                    hlsInstance = new Hls({ enableWorker: true, lowLatencyMode: true });
                     hlsInstance.loadSource(mediaUrl);
                     hlsInstance.attachMedia(techVideoElement);
                     hlsInstance.on(Hls.Events.MANIFEST_PARSED, function() {
-                        techVideoElement.play().catch(function(err) {
-                            console.log("Autoplay notification:", err);
-                        });
+                        techVideoElement.play().catch(err => console.log("Autoplay notification:", err));
                     });
                 } else if (techVideoElement.canPlayType('application/vnd.apple.mpegurl')) {
-                    vjsPlayer.src({
-                        src: mediaUrl,
-                        type: 'application/x-mpegURL'
-                    });
-                    vjsPlayer.play().catch(function(err) {
-                        console.log("Autoplay notification:", err);
-                    });
+                    vjsPlayer.src({ src: mediaUrl, type: 'application/x-mpegURL' });
+                    vjsPlayer.play().catch(err => console.log("Autoplay notification:", err));
                 }
             } else if (playerType === 'direct-iframe') {
-                if (vjsPlayer) {
-                    vjsPlayer.pause();
-                }
-
+                if (vjsPlayer) vjsPlayer.pause();
                 vjsBox.classList.remove('active-player');
                 iframePlayer.classList.add('active-player');
                 playerLabel.textContent = 'Direct iFrame Player';
